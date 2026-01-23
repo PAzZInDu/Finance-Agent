@@ -1,0 +1,1 @@
+prin(nam,e_)
